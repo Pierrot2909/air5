@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="fr"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Petites annonces — Club Air-5</title><meta name="description" content="Pièces, véhicules et recherches : les petites annonces des adhérents."><link rel="icon" href="/favicon.png" type="image/png"><link rel="stylesheet" href="/_astro/_slug_.Dgcxh4BF.css">
+<style>.titre-img[data-astro-cid-okpzibxw]{display:flex;align-items:center;gap:1rem;margin-bottom:.6rem}.titre-img[data-astro-cid-okpzibxw] img[data-astro-cid-okpzibxw]{width:88px;height:88px;border-radius:14px;object-fit:cover;flex:none}.titre-img[data-astro-cid-okpzibxw] h1[data-astro-cid-okpzibxw]{margin:0}
+</style></head> <body> <a class="skip" href="#contenu">Aller au contenu</a> <header class="site-header"> <div class="wrap header-in"> <a class="logo" href="/" aria-label="Club Air-5 — accueil"> <img class="logo-img" src="/images/logoair5bleu.png" alt="" height="56"> <span>Club Air-5</span> </a> <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Ouvrir le menu"> <label for="menu-toggle" class="burger" aria-hidden="true"><span></span></label> <nav aria-label="Navigation principale"> <ul> <li><a href="/">Accueil</a></li><li><a href="/vehicules">Nos Renault 5</a></li><li><a href="/documentation">Documentation</a></li><li><a href="/sorties">Rencontres &amp; sorties</a></li><li><a href="/annonces" aria-current="page">Annonces</a></li><li><a href="/association">L&#39;association</a></li> <li><a class="btn btn-small" href="/adhesion">Adhérer</a></li> </ul> </nav> </div> </header> <main id="contenu"> <div class="wrap page-head" data-astro-cid-okpzibxw> <div class="titre-img" data-astro-cid-okpzibxw> <img src="/images/annonces.jpg" alt="" width="88" height="88" data-astro-cid-okpzibxw> <h1 data-astro-cid-okpzibxw>Petites annonces</h1> </div> <p class="muted" data-astro-cid-okpzibxw>Pièces, véhicules, recherches : les annonces déposées par les adhérents.</p> <div class="filters" id="filters" role="group" aria-label="Filtrer par catégorie" data-astro-cid-okpzibxw> <button type="button" data-f="" aria-pressed="true" data-astro-cid-okpzibxw>Toutes</button> <button type="button" data-f="Vente de pièces" aria-pressed="false" data-astro-cid-okpzibxw>Vente de pièces</button> </div> <div class="grid" id="list" data-astro-cid-okpzibxw> <div data-cat="Vente de pièces" data-expire="" data-astro-cid-okpzibxw> <a class="card" href="/annonces/2026-10-26-exemple" data-astro-cid-okpzibxw> <img src="/images/placeholder.svg" alt="Exemple : vends jantes d'origine R5" loading="lazy" data-astro-cid-okpzibxw> <div class="card-body" data-astro-cid-okpzibxw> <span class="tag" data-astro-cid-okpzibxw>Vente de pièces</span> <h3 data-astro-cid-okpzibxw>Exemple : vends jantes d&#39;origine R5</h3> <p class="muted" data-astro-cid-okpzibxw>80 € · Orléans</p> <p class="muted" data-astro-cid-okpzibxw>Publiée le 26 octobre 2026</p> </div> </a> </div> </div> <p id="empty" class="muted" hidden data-astro-cid-okpzibxw>Aucune annonce pour le moment.</p> </div> <script>
+    (function () {
+      var now = Date.now(), list = document.getElementById('list');
+      Array.from(list.children).forEach(function (el) {
+        if (el.dataset.expire && new Date(el.dataset.expire).getTime() + 24 * 3600 * 1000 < now) el.remove();
+      });
+      var empty = document.getElementById('empty');
+      function check() {
+        empty.hidden = Array.from(list.children).some(function (c) { return !c.hidden; });
+      }
+      var btns = document.querySelectorAll('#filters button');
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+          Array.from(list.children).forEach(function (c) {
+            c.hidden = !!b.dataset.f && c.dataset.cat !== b.dataset.f;
+          });
+          check();
+        });
+      });
+      check();
+    })();
+  </script> </main> <footer class="site-footer"> <div class="wrap foot-in"> <div> <strong>Club Air-5</strong> <p>Association loi 1901 —  75 avenue Paul Doumer 93330 Neuilly sur Marne</p> </div> <div> <p><a href="mailto:air5@ymail.com">air5@ymail.com</a></p> <p>    </p> <p><a href="/mentions-legales">Mentions légales</a></p> </div> </div> </footer> </body></html> 
