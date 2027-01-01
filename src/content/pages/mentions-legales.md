@@ -26,11 +26,15 @@ Directeur de la publication : Michel PERRIER (Président)
 
 **3. Hébergement du site**
 
-Le site est hébergé par la société Netlify, Inc.
+Le site est hébergé par la société Infomaniak Network SA, société de droit suisse.
 
-Adresse : 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.
+Adresse : Rue Eugène-Marziano 25, 1227 Les Acacias (Genève), Suisse.
 
-Contact : support@netlify.com / Site web : netlify.com
+Numéro d'identification (IDE) : CHE-103.167.648
+
+Téléphone : +41 22 593 50 04
+
+Site web : www.infomaniak.com
 
 **4. Propriété intellectuelle**
 
@@ -48,7 +52,7 @@ Adhésion et paiement de la cotisation : ils s'effectuent sur la plateforme Hell
 
 Contenus publiés sur le site : noms ou prénoms, villes, photographies, fiches de véhicules et coordonnées des petites annonces ne sont publiés qu'avec l'accord des personnes concernées. Les coordonnées figurant dans une annonce sont visibles de tous.
 
-Journaux techniques : l'hébergeur Netlify peut enregistrer des données techniques de connexion (adresse IP, date, pages consultées) pour assurer la sécurité et le fonctionnement du service.
+Journaux techniques : l'hébergeur Infomaniak peut enregistrer des données techniques de connexion (adresse IP, date, pages consultées) pour assurer la sécurité et le fonctionnement du service
 
 Finalités : gestion des adhésions, organisation des rencontres et sorties, présentation des véhicules, modération des annonces et communication du club.
 
