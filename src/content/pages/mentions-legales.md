@@ -12,7 +12,7 @@ Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la co
 
 **1. Éditeur du site**
 
-Le présent site est édité par l'association Club Air-5, association régie par la loi du 1er juillet 1901 et le décret du 16 août 1901.
+Le présent site est édité par l'association Air-5, association régie par la loi du 1er juillet 1901 et le décret du 16 août 1901.
 
 Siège social : 75 avenue Paul Doumer 93330 Neuilly sur Marne 
 
