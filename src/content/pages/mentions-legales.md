@@ -8,7 +8,7 @@ publie: true
 
 Dernière mise à jour : **6 décembre 2026**
 
-Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la confiance en l'économie numérique (LCEN), il est précisé aux utilisateurs du site https://air-5.netlify.app/ l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi.
+Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la confiance en l'économie numérique (LCEN), il est précisé aux utilisateurs du site https://www.clubair5.fr/ l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi.
 
 **1. Éditeur du site**
 
